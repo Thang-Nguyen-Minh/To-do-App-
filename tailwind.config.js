@@ -10,6 +10,9 @@ export default {
       colors: {
         shopee: "#EE4D2D",
       },
+      fontFamily: {
+        sans: ['Inter', 'sans-serif'],
+      },
     },
   },
   plugins: [],
